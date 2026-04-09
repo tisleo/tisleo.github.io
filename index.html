@@ -6,8 +6,8 @@
         <title>tisleo</title>
         <style>
             :root {
-                /* https://tailwindcss.com */
-                --neutral-950: oklch(14.5% 0 0);
+                /* from https://tailwindcss.com/docs/colors */
+                --neutral-800: oklch(26.9% 0 0);
                 --sm: 640px;
             }
 
@@ -27,18 +27,25 @@
                 display: flex;
                 justify-content: center;
                 align-items: center;
+                color: var(--neutral-800);
             }
 
             main {
                 max-width: var(--sm);
                 display: flex;
                 flex-direction: column;
-                gap: 1rem;
+                gap: 2rem;
+            }
+
+            footer {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
             }
 
             p {
-                color: var(--neutral-950);
                 text-align: justify;
+                line-height: 1.5;
             }
 
             a {
@@ -64,20 +71,23 @@
     <body>
         <main>
             <p>
-                Hi, I'm Leo. I'm a junior fullstack developer. I live in the UK,
+                Hi, I'm Leo. I'm a software developer. I live in the UK,
                 studying as an apprentice for a Digital Technologies degree
-                (L6). Currently I am gaining experience building, leading and
-                delivering a range of custom AI software solutions for SMEs.
+                (Level 6). Currently, I am gaining experience building, leading,
+                and delivering a range of custom AI software solutions for SMEs.
             </p>
 
-            <a
-                href="https://github.com/tisleo"
-                aria-label="Visit my GitHub profile."
-                referrerpolicy="no-referrer"
-                rel="noreferrer"
-            >
-                GitHub
-            </a>
+            <footer>
+                <a
+                    href="https://github.com/tisleo"
+                    aria-label="Visit my GitHub profile."
+                    referrerpolicy="no-referrer"
+                    rel="noreferrer"
+                >
+                    GitHub
+                </a>
+                <div>&copy; 2026 tisleo</div>
+            </footer>
         </main>
 
         <script>
